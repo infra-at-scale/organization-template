@@ -9,10 +9,18 @@ module "vnet" {
   source  = "Azure/avm-res-network-virtualnetwork/azurerm"
   version = "0.10.0"
 
+  # Required:
   address_space       = ["10.0.0.0/16"]
   location            = data.terraform_remote_state.rg_default_eastus.outputs.resource.location
-  name                = module.naming.virtual_network.name
   resource_group_name = data.terraform_remote_state.rg_default_eastus.outputs.resource.name
+
+  # Optional:
+  name = module.naming.virtual_network.name
+
+  role_assignments = {
+    /* Follow module documentation for role assignments */
+  }
+
   subnets = {
     "${module.naming.subnet.name}-1" = {
       name             = "${module.naming.subnet.name}-1"
@@ -31,9 +39,5 @@ module "vnet" {
   tags = {
     Environment = "Non-Prod"
     /* Your other tagging conventions */
-  }
-
-  role_assignments = {
-    /* Follow module documentation for role assignments */
   }
 }
