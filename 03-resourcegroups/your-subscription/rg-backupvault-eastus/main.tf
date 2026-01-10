@@ -9,14 +9,11 @@ module "rg" {
   source  = "Azure/avm-res-resources-resourcegroup/azurerm"
   version = "0.2.1"
 
+  # Required:
   location = local.location
   name     = module.naming.resource_group.name
 
-  tags = {
-    Environment = "Non-Prod"
-    /* Your other tagging conventions */
-  }
-
+  # Optional:
   lock = {
     kind = "CanNotDelete"
     name = "RG delete protection"
@@ -24,5 +21,10 @@ module "rg" {
 
   role_assignments = {
     /* Follow module documentation for role assignments */
+  }
+
+  tags = {
+    Environment = "Non-Prod"
+    /* Your other tagging conventions */
   }
 }
