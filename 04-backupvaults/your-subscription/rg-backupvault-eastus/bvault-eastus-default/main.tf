@@ -1,6 +1,6 @@
 module "backupvault" {
   source  = "Azure/avm-res-dataprotection-backupvault/azurerm"
-  version = "0.3.0"
+  version = "~> 0.3.0"
 
   # Required:
   datastore_type      = "VaultStore"

@@ -1,6 +1,6 @@
 module "private_dns_zone" {
   source  = "Azure/avm-res-network-privatednszone/azurerm"
-  version = "0.4.2"
+  version = "~> 0.4.0"
 
   # Required:
   domain_name = "private.your-domain"

@@ -1,13 +1,13 @@
 module "naming" {
   source  = "Azure/naming/azurerm"
-  version = "0.4.2"
+  version = "~> 0.4.0"
 
   suffix = ["default-${local.location}"]
 }
 
 module "rg" {
   source  = "Azure/avm-res-resources-resourcegroup/azurerm"
-  version = "0.2.1"
+  version = "~> 0.2.0"
 
   # Required:
   location = local.location

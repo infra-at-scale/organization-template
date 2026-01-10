@@ -26,7 +26,7 @@ resource "azuread_application_federated_identity_credential" "this" {
 /* Role assignments */
 module "role_assignments" {
   source  = "Azure/avm-res-authorization-roleassignment/azurerm"
-  version = "0.3.0"
+  version = "~> 0.3.0"
 
   # Optional:
   role_assignments_azure_resource_manager = {

@@ -1,13 +1,13 @@
 module "naming" {
   source  = "Azure/naming/azurerm"
-  version = "0.4.2"
+  version = "~> 0.4.0"
 
   suffix = ["default-${data.terraform_remote_state.rg_default_eastus.outputs.resource.location}"]
 }
 
 module "vnet" {
   source  = "Azure/avm-res-network-virtualnetwork/azurerm"
-  version = "0.10.0"
+  version = "~> 0.10.0"
 
   # Required:
   address_space       = ["10.0.0.0/16"]

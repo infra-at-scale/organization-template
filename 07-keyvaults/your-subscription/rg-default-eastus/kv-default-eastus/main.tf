@@ -1,13 +1,13 @@
 module "naming" {
   source  = "Azure/naming/azurerm"
-  version = "0.4.2"
+  version = "~> 0.4.0"
 
   suffix = ["default-${data.terraform_remote_state.rg_default_eastus.outputs.resource.location}"]
 }
 
 module "kv" {
   source  = "Azure/avm-res-keyvault-vault/azurerm"
-  version = "0.10.1"
+  version = "~> 0.10.0"
 
   # Required:
   location            = data.terraform_remote_state.rg_default_eastus.outputs.resource.location
