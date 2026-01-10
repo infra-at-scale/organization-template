@@ -158,7 +158,8 @@ Application-level infrastructure (VMs, Storage Accounts, AKS, etc.) is intention
 
 Contributions are welcome! See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for guidelines.
 
-> ⚠️ Please note that this project is developed and maintained in focused time blocks to ensure quality. Contributions and issues will be addressed on a best-effort basis, depending on ongoing priorities.
+> [!IMPORTANT]
+> Please note that this project is developed and maintained in focused time blocks to ensure quality. Contributions and issues will be addressed on a best-effort basis, depending on ongoing priorities.
 
 ## 📄 License
 
