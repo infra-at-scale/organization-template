@@ -15,11 +15,9 @@ See [FAQ](./docs/FAQ.md) for details.
 ## Table of contents
 
 * [Getting Started](#-getting-started)
-
   * [GitHub Actions (Recommended)](#-1-github-actions-recommended)
   * [Windows (PowerShell)](#️-2-windows-powershell)
   * [Linux / Mac OS (Bash)](#-3-linux--mac-os-bash)
-
 * [Naming convention](#️-naming-convention)
 * [Execution order](#-execution-order)
 * [Scope](#️-scope)
